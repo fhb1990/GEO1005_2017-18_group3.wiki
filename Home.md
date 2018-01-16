@@ -1,2 +1,2 @@
-Welcome to the _**Evacu8** _**Plug-in for QGIS Desktop 2.18.12**
+Welcome to the **Evacu8** **Plug-in for QGIS Desktop 2.18.12**
 
