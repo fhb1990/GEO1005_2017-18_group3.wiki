@@ -1,1 +1,0 @@
-![](https://github.com/fhb1990/GEO1005_2017-18_group3/blob/master/Images/Data%20Model%201.PNG)
