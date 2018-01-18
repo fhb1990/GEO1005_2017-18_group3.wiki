@@ -9,5 +9,5 @@ Welcome to the Evacu8 wiki!
 04. **Workflow**: Concise Workflow Chart
 05. **Data Model & Analysis**: Datasets & Relations
 06. **Plugin Manual**: Full Documentation
-07. **Future Improvements**: 
+07. **Future Improvements**: Potential future updates
 
