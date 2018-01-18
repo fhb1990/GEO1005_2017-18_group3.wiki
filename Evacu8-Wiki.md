@@ -9,7 +9,7 @@ This plugin was developed by the students Francisco Gabriel Garcia Gonzalez, Fre
 The main goal of this plugin is to help decision makers with building evacuation in case of emergency. In particular, the whole concept of the plugin is based on a hypothetical terrorist attack in the Rotterdam Municipality. Nonetheless, it can be used for any other kind of emergencies.
 
 **Contents**
-01. **Basics**: Introduction & Requirements
+01. **Quick Start**: Introduction & Requirements
 02. **Concept**: Plugin Background Story
 03. **Workflow**: Concise Workflow Chart
 04. **Data Model**: Datasets & Relations
