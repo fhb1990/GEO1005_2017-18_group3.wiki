@@ -11,6 +11,6 @@ The main goal of this plugin is to help decision makers with building evacuation
 02. **Concept**: Plugin Background Story
 03. **Workflow**: Concise Workflow Chart
 04. **Data Model**: Datasets & Relations
-05. **Early Sketches of UI**: Firts Ideas
+05. **Early Sketches of UI**: First Ideas
 06. **Plugin Manual**: Full Documentation
 
