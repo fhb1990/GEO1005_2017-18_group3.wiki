@@ -7,7 +7,7 @@ Welcome to the Evacu8 wiki!
 02. **Quick Start**: System Requirements & Installation Guide
 03. **Concept**: Plugin Background Story
 04. **Workflow**: Concise Workflow Chart
-05. **Data Model**: Datasets & Relations
+05. **Data Model & Analysis**: Datasets & Relations
 06. **Plugin Manual**: Full Documentation
 07. **Future Improvements**: 
 
